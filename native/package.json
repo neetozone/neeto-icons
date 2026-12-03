@@ -1,6 +1,6 @@
 {
   "name": "@bigbinary/neeto-icons-rn",
-  "version": "1.23.2",
+  "version": "1.24.0",
   "main": "./dist/icons/index.ts",
   "files": [
     "dist",
