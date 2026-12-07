@@ -1,5 +1,5 @@
 import fs from "fs";
-import glob from "glob";
+import { glob } from "glob";
 import uppercamelcase from "uppercamelcase";
 import path from "path";
 import mkdirp from "mkdirp";
@@ -49,10 +49,9 @@ const generateComponents = () => {
         mkdirp.sync(destination);
 
         // read the icon source
-        glob(source, (err, icons) => {
-          if (err) {
-            throw err;
-          }
+        glob(source).then((icons) => {
+          // glob 9+ no longer sorts its results; keep the order glob 7 gave
+          icons.sort((a, b) => a.localeCompare(b, "en"));
 
           if (icons.length === 0) {
             throw Error(
