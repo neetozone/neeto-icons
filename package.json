@@ -1,6 +1,6 @@
 {
   "name": "@bigbinary/neeto-icons",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "vinay0x",
   "license": "MIT",
   "types": "./icons.d.ts",
