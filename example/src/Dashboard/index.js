@@ -8,7 +8,7 @@ import * as appIcons from "../../../generate/app-icons";
 import * as typefaceLogos from "../../../generate/typeface-logos";
 import * as miscIcons from "../../../generate/misc";
 import * as elements from "../../../generate/elements";
-import { useSearchParams } from "react-router-dom";
+import { useSearchParams } from "react-router";
 
 function Dashboard() {
   const [searchTerm, setSearchTerm] = useState("");
