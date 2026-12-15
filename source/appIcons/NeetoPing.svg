@@ -1,0 +1,8 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="800" rx="160" fill="black"/>
+<g transform="matrix(9.21951 0 0 9.21951 174.12195 211)">
+<path d="M14 10H28A10 10 0 0 1 38 20V28A10 10 0 0 1 28 38H4V20A10 10 0 0 1 14 10Z" fill="#74DC68"/>
+<circle cx="37" cy="11" r="8" fill="#4CC556"/>
+<path d="M29.0559 10.0559A10 10 0 0 1 37.9441 18.9441A8 8 0 0 1 29.0559 10.0559Z" fill="#0BA84A"/>
+</g>
+</svg>
