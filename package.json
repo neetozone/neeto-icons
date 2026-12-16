@@ -1,6 +1,6 @@
 {
   "name": "@neetohq/neeto-icons",
-  "version": "9.0.0",
+  "version": "10.0.0",
   "author": "vinay0x",
   "license": "MIT",
   "types": "./icons.d.ts",
@@ -127,7 +127,9 @@
     "react-dom": "^18.3.1 || ^19.0.0"
   },
   "repository": "https://github.com/bigbinary/neeto-icons.git",
-  "publishConfig": {"access": "restricted"},
+  "publishConfig": {
+    "access": "restricted"
+  },
   "homepage": "https://neeto-icons.neeto.com",
   "sideEffects": false
 }
