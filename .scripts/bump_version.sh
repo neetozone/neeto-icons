@@ -14,7 +14,7 @@ bump_package() {
   yarn config set version-tag-prefix "v"
   yarn version --"$VERSION_LABEL" --no-git-tag-version
   echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" >~/.npmrc
-  yarn publish --non-interactive --access public
+  yarn publish --non-interactive --access restricted
 }
 
 bump_react_native_package() {
@@ -25,7 +25,7 @@ bump_react_native_package() {
   yarn config set version-tag-prefix "v"
   yarn version --"$VERSION_LABEL" --no-git-tag-version
   echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" >~/.npmrc
-  yarn publish --non-interactive --access public
+  yarn publish --non-interactive --access restricted
 }
 
 raise_pr() {
