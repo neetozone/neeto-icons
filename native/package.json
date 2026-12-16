@@ -1,5 +1,5 @@
 {
-  "name": "@bigbinary/neeto-icons-rn",
+  "name": "@neetohq/neeto-icons-rn",
   "version": "2.0.3",
   "main": "./dist/icons/index.ts",
   "files": [
