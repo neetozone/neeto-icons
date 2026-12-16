@@ -1,6 +1,6 @@
 {
   "name": "@neetohq/neeto-icons-rn",
-  "version": "2.0.3",
+  "version": "9.0.0",
   "main": "./dist/icons/index.ts",
   "files": [
     "dist",
