@@ -14,7 +14,7 @@ bump_package() {
   yarn config set version-tag-prefix "v"
   yarn version --"$VERSION_LABEL" --no-git-tag-version
   echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN:?is not set. Add it as a NeetoCI variable}" >~/.npmrc
-  npx -y npm@11.21.3 stage publish --access restricted
+  bash "$(git rev-parse --show-toplevel)/.scripts/stage_and_approve.sh"
 }
 
 bump_react_native_package() {
@@ -24,7 +24,7 @@ bump_react_native_package() {
   yarn generate
   yarn config set version-tag-prefix "v"
   yarn version --"$VERSION_LABEL" --no-git-tag-version
-  npx -y npm@11.21.3 stage publish --access restricted
+  bash "$(git rev-parse --show-toplevel)/.scripts/stage_and_approve.sh"
 }
 
 raise_pr() {
