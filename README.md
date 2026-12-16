@@ -15,13 +15,13 @@ neeto products built at BigBinary.
 Web:
 
 ```
-yarn add @bigbinary/neeto-icons
+yarn add @neetohq/neeto-icons
 ```
 
 React Native:
 
 ```
-yarn add @bigbinary/neeto-icons-rn
+yarn add @neetohq/neeto-icons-rn
 ```
 
 ### Instructions for development
@@ -49,13 +49,13 @@ instructions to develop the frontend package.
 Web:
 
 ```javascript
-import { Clock } from "@bigbinary/neeto-icons";
+import { Clock } from "@neetohq/neeto-icons";
 ```
 
 React Native:
 
 ```javascript
-import { Clock } from "@bigbinary/neeto-icons-rn";
+import { Clock } from "@neetohq/neeto-icons-rn";
 ```
 
 Anywhere in your React file
@@ -69,25 +69,25 @@ Anywhere in your React file
 Every category is available as a barrel:
 
 ```javascript
-import { NeetoSite } from "@bigbinary/neeto-icons-rn/app-icons";
-import { Keyboard } from "@bigbinary/neeto-icons-rn/elements";
-import { Clock } from "@bigbinary/neeto-icons-rn/icons";
-import { Neeto } from "@bigbinary/neeto-icons-rn/logos";
-import { Windows } from "@bigbinary/neeto-icons-rn/misc";
-import { Neeto as NeetoTypeface } from "@bigbinary/neeto-icons-rn/typeface-logos";
+import { NeetoSite } from "@neetohq/neeto-icons-rn/app-icons";
+import { Keyboard } from "@neetohq/neeto-icons-rn/elements";
+import { Clock } from "@neetohq/neeto-icons-rn/icons";
+import { Neeto } from "@neetohq/neeto-icons-rn/logos";
+import { Windows } from "@neetohq/neeto-icons-rn/misc";
+import { Neeto as NeetoTypeface } from "@neetohq/neeto-icons-rn/typeface-logos";
 ```
 
 Each icon can also be imported on its own, as a default export, so that the bundler only pulls in what is used:
 
 ```javascript
-import Clock from "@bigbinary/neeto-icons-rn/icons/Clock";
-import Neeto from "@bigbinary/neeto-icons-rn/logos/Neeto";
+import Clock from "@neetohq/neeto-icons-rn/icons/Clock";
+import Neeto from "@neetohq/neeto-icons-rn/logos/Neeto";
 ```
 
 Every category is also reachable through a single namespaced entry point:
 
 ```javascript
-import { Icons, Logos, Misc } from "@bigbinary/neeto-icons-rn/namespaces";
+import { Icons, Logos, Misc } from "@neetohq/neeto-icons-rn/namespaces";
 
 <Icons.Clock size={24} />;
 ```
@@ -95,7 +95,7 @@ import { Icons, Logos, Misc } from "@bigbinary/neeto-icons-rn/namespaces";
 The props type is exported separately:
 
 ```typescript
-import type { IconProps } from "@bigbinary/neeto-icons-rn/types";
+import type { IconProps } from "@neetohq/neeto-icons-rn/types";
 ```
 
 #### Metro configuration
@@ -115,13 +115,13 @@ module.exports = {
 ### Product logos
 
 ```javascript
-import { Neeto } from "@bigbinary/neeto-icons/logos";
+import { Neeto } from "@neetohq/neeto-icons/logos";
 ```
 
 ### App icons
 
 ```javascript
-import { NeetoSite } from "@bigbinary/neeto-icons/app-icons";
+import { NeetoSite } from "@neetohq/neeto-icons/app-icons";
 ```
 
 ### Props
@@ -136,12 +136,12 @@ import { NeetoSite } from "@bigbinary/neeto-icons/app-icons";
 ### Misc icons
 
 ```javascript
-import { Windows } from "@bigbinary/neeto-icons/misc";
+import { Windows } from "@neetohq/neeto-icons/misc";
 <Windows  size={36} />
 ```
 
 ```javascript
-import { Razorpay } from "@bigbinary/neeto-icons/misc";
+import { Razorpay } from "@neetohq/neeto-icons/misc";
 <Razorpay  width={100}  height={32} />
 <Razorpay  width={100}  />
 ```
@@ -160,7 +160,7 @@ import { Razorpay } from "@bigbinary/neeto-icons/misc";
 ### Typeface logos
 
 ```javascript
-import { Neeto } from "@bigbinary/neeto-icons/typeface-logos";
+import { Neeto } from "@neetohq/neeto-icons/typeface-logos";
 ```
 
 Anywhere in your React file
@@ -180,7 +180,7 @@ Anywhere in your React file
 ### Elements
 
 ```javascript
-import { Keyboard } from "@bigbinary/neeto-icons/elements";
+import { Keyboard } from "@neetohq/neeto-icons/elements";
 ```
 
 Anywhere in your React file

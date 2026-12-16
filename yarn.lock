@@ -897,11 +897,6 @@
     "@babel/helper-string-parser" "^7.29.15"
     "@babel/helper-validator-identifier" "^7.29.7"
 
-"@bigbinary/neetoui@^8.3.62":
-  version "8.3.78"
-  resolved "https://registry.yarnpkg.com/@bigbinary/neetoui/-/neetoui-8.3.78.tgz#b8ec0646edcde0d1c7fb4c30d18f03aa6d0a93e1"
-  integrity sha512-pziOmhV71pIpEZ9P2eW8dT6jzL7b0q2A9nOIImyc/0UpA/5TRiXO4dvAZFqX3eqgdZVY1A2ZtcdoDero9vxXiQ==
-
 "@discoveryjs/json-ext@^0.5.0":
   version "0.5.7"
   resolved "https://registry.yarnpkg.com/@discoveryjs/json-ext/-/json-ext-0.5.7.tgz#1d572bfbbe14b7704e0ba0f39b74815b84870d70"
@@ -1119,6 +1114,11 @@
   version "2.0.5"
   resolved "https://registry.yarnpkg.com/@leichtgewicht/ip-codec/-/ip-codec-2.0.5.tgz#4fc56c15c580b9adb7dc3c333a134e540b44bfb1"
   integrity sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==
+
+"@neetohq/neetoui@npm:@bigbinary/neetoui@^8.3.62":
+  version "8.14.3"
+  resolved "https://registry.yarnpkg.com/@bigbinary/neetoui/-/neetoui-8.14.3.tgz#dab0f845dd235a12a79be1a00d3d69c444eb760c"
+  integrity sha512-Numbqv4nVtlQsrpKW/QLB7MzAoAca7TDxNU1SEz9L2WQ2EKwWYjBgwl48dzbi8CWNsm8UTqdm2+WsKSt7S/nxA==
 
 "@nicolo-ribaudo/chokidar-2@2.1.8-no-fsevents.3":
   version "2.1.8-no-fsevents.3"

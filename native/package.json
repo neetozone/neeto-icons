@@ -1,6 +1,6 @@
 {
-  "name": "@bigbinary/neeto-icons-rn",
-  "version": "2.0.3",
+  "name": "@neetohq/neeto-icons-rn",
+  "version": "9.0.0",
   "main": "./dist/icons/index.ts",
   "files": [
     "dist",
@@ -107,5 +107,6 @@
     "react-native-svg": ">=13.0.0"
   },
   "repository": "https://github.com/bigbinary/neeto-icons.git",
+  "publishConfig": {"access": "restricted"},
   "sideEffects": false
 }
