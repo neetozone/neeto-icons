@@ -126,7 +126,7 @@
     "react": "^18.3.1 || ^19.0.0",
     "react-dom": "^18.3.1 || ^19.0.0"
   },
-  "repository": "https://github.com/bigbinary/neeto-icons.git",
+  "repository": "https://github.com/neetozone/neeto-icons.git",
   "publishConfig": {
     "access": "restricted"
   },
