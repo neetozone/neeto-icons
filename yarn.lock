@@ -1115,10 +1115,10 @@
   resolved "https://registry.yarnpkg.com/@leichtgewicht/ip-codec/-/ip-codec-2.0.5.tgz#4fc56c15c580b9adb7dc3c333a134e540b44bfb1"
   integrity sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==
 
-"@neetohq/neetoui@npm:@bigbinary/neetoui@^8.3.62":
-  version "8.14.3"
-  resolved "https://registry.yarnpkg.com/@bigbinary/neetoui/-/neetoui-8.14.3.tgz#dab0f845dd235a12a79be1a00d3d69c444eb760c"
-  integrity sha512-Numbqv4nVtlQsrpKW/QLB7MzAoAca7TDxNU1SEz9L2WQ2EKwWYjBgwl48dzbi8CWNsm8UTqdm2+WsKSt7S/nxA==
+"@neetohq/neetoui@10.0.2":
+  version "10.0.2"
+  resolved "https://registry.yarnpkg.com/@neetohq/neetoui/-/neetoui-10.0.2.tgz#8d3d9e094999d70431d572733400b6622317bc2f"
+  integrity sha512-wZeYy+x1qlXY29b9RYSjIVtO76bx5BC5EZ6v0IRmKGwVxOw9ygsHBgUDJTlA1wQmFM+HM9F15fJL0fjBNdD9UQ==
 
 "@nicolo-ribaudo/chokidar-2@2.1.8-no-fsevents.3":
   version "2.1.8-no-fsevents.3"
