@@ -1,12 +1,1 @@
-<svg width="373" height="373" viewBox="0 0 373 373" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_1440_756)">
-<path d="M44.7158 367.087V2.88281H207.898C274.511 2.88281 328.511 56.883 328.511 123.496C328.511 190.108 274.511 244.109 207.898 244.109H167.694V367.087H44.7158Z" fill="#5BCC5A"/>
-<path d="M44.8424 121.646H167.945V367.85H44.8424V121.646Z" fill="#75DC66"/>
-<path d="M44.7168 121.131H167.695L167.694 244.109L44.7168 121.131Z" fill="#0DA84C"/>
-</g>
-<defs>
-<clipPath id="clip0_1440_756">
-<rect width="371.52" height="371.52" fill="white" transform="translate(0.640625 0.640625)"/>
-</clipPath>
-</defs>
-</svg>
+<svg width="373" height="373" viewBox="0 0 373 373" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-131.84 -132.24) scale(0.7978)"><path d="M264.824 571.919V226.479H419.599C482.78 226.479 533.999 277.697 533.999 340.878C533.999 404.059 482.78 455.277 419.599 455.277H381.466V571.919H264.824Z" fill="#5BCC5A" /><path d="M264.944 339.123H381.705V572.643H264.944V339.123Z" fill="#75DC66" /><path d="M264.825 338.634H381.467L381.466 455.277L264.825 338.634Z" fill="#0DA84C" /><g><g transform="matrix(-1 0 0 1 645 0)"><g transform="translate(396 474) rotate(-18) scale(1.12)"><path d="M-26 0H34V118H-26Z" fill="#A80F28" /><rect x="-26" y="50" width="60" height="18" rx="0" fill="#FFFFFF" /><rect x="-26" y="84" width="60" height="18" rx="0" fill="#FFFFFF" /><path d="M-19 116V136" stroke="#A80F28" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M-4 116V136" stroke="#A80F28" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M12 116V136" stroke="#A80F28" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M27 116V136" stroke="#A80F28" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none" /></g><path d="M242 444C242 426 258 422 274 427C308 437 346 437 380 425C398 419 412 430 412 446V466C412 483 400 490 384 495C344 507 306 507 268 497C252 493 242 486 242 470Z" fill="#E5243B" /><path d="M282 430L302 433L298 501L278 498Z" fill="#FFFFFF" /><path d="M334 433L354 436L350 504L330 501Z" fill="#FFFFFF" /><path d="M380 425C398 419 412 430 412 446V466C412 483 400 490 384 495C376 474 372 448 380 425Z" fill="#A80F28" /></g></g></g></svg>
