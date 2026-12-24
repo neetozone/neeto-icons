@@ -35,7 +35,7 @@
     "./christmas-app-icons-white/*": {
       "import": "./dist/christmas-app-icons-white/*.js",
       "require": "./dist/cjs/christmas-app-icons-white/*.js",
-      "types": "./christmas-app-icons-white.d.ts"
+      "types": "./dist/christmas-app-icons-white/*.d.ts"
     },
     "./christmas-app-icons-black": {
       "import": "./dist/christmas-app-icons-black/index.js",
@@ -45,7 +45,7 @@
     "./christmas-app-icons-black/*": {
       "import": "./dist/christmas-app-icons-black/*.js",
       "require": "./dist/cjs/christmas-app-icons-black/*.js",
-      "types": "./christmas-app-icons-black.d.ts"
+      "types": "./dist/christmas-app-icons-black/*.d.ts"
     },
     "./logos": {
       "import": "./dist/logos/index.js",

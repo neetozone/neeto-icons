@@ -90,6 +90,7 @@ export const COMPONENT_GENERATION_CONFIG = [
     destination: "./generate/christmas-app-icons-white",
     source: "./source/christmasAppIconsWhite/**.svg",
     iconType: OTHER_ICON_TYPE,
+    singleIconTypes: true,
   },
   {
     options: {
@@ -102,6 +103,7 @@ export const COMPONENT_GENERATION_CONFIG = [
     destination: "./generate/christmas-app-icons-black",
     source: "./source/christmasAppIconsBlack/**.svg",
     iconType: OTHER_ICON_TYPE,
+    singleIconTypes: true,
   },
   {
     options: {
