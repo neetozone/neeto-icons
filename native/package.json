@@ -36,6 +36,26 @@
       "import": "./dist/appIcons/*.tsx",
       "default": "./dist/appIcons/*.tsx"
     },
+    "./christmas-app-icons-white": {
+      "types": "./lib/typescript/dist/christmasAppIconsWhite/index.d.ts",
+      "import": "./dist/christmasAppIconsWhite/index.ts",
+      "default": "./dist/christmasAppIconsWhite/index.ts"
+    },
+    "./christmas-app-icons-white/*": {
+      "types": "./lib/typescript/dist/christmasAppIconsWhite/*.d.ts",
+      "import": "./dist/christmasAppIconsWhite/*.tsx",
+      "default": "./dist/christmasAppIconsWhite/*.tsx"
+    },
+    "./christmas-app-icons-black": {
+      "types": "./lib/typescript/dist/christmasAppIconsBlack/index.d.ts",
+      "import": "./dist/christmasAppIconsBlack/index.ts",
+      "default": "./dist/christmasAppIconsBlack/index.ts"
+    },
+    "./christmas-app-icons-black/*": {
+      "types": "./lib/typescript/dist/christmasAppIconsBlack/*.d.ts",
+      "import": "./dist/christmasAppIconsBlack/*.tsx",
+      "default": "./dist/christmasAppIconsBlack/*.tsx"
+    },
     "./logos": {
       "types": "./lib/typescript/dist/logos/index.d.ts",
       "import": "./dist/logos/index.ts",

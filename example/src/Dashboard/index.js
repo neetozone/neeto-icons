@@ -5,6 +5,8 @@ import { Toaster } from "react-hot-toast";
 import * as icons from "../../../generate/icons";
 import * as logos from "../../../generate/logos";
 import * as appIcons from "../../../generate/app-icons";
+import * as christmasAppIconsWhite from "../../../generate/christmas-app-icons-white";
+import * as christmasAppIconsBlack from "../../../generate/christmas-app-icons-black";
 import * as typefaceLogos from "../../../generate/typeface-logos";
 import * as miscIcons from "../../../generate/misc";
 import * as elements from "../../../generate/elements";
@@ -54,6 +56,10 @@ function Dashboard() {
       <IconsList icons={logos} listName="logos" {...commonProps} />
       <h2 className="px-8 pt-4 neeto-ui-text-gray-800 font-semibold">App Icons</h2>
       <IconsList icons={appIcons} listName="appIcons" {...commonProps} />
+      <h2 className="px-8 pt-4 neeto-ui-text-gray-800 font-semibold">Christmas App Icons (White)</h2>
+      <IconsList icons={christmasAppIconsWhite} listName="christmasAppIconsWhite" {...commonProps} />
+      <h2 className="px-8 pt-4 neeto-ui-text-gray-800 font-semibold">Christmas App Icons (Black)</h2>
+      <IconsList icons={christmasAppIconsBlack} listName="christmasAppIconsBlack" {...commonProps} />
       <h2 className="px-8 pt-4 neeto-ui-text-gray-800 font-semibold">Typeface Logos</h2>
       <IconsList
         icons={typefaceLogos}

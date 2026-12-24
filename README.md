@@ -37,6 +37,7 @@ instructions to develop the frontend package.
    - `logos/` for product logos
    - `typefaceLogos/` for product typeface logos
    - `appIcons/` for app icons
+   - `christmasAppIconsWhite/` and `christmasAppIconsBlack/` for the Christmas versions of the app icons
    - `misc/` for miscellaneous icons
    - `elements/` for elements
 
@@ -70,6 +71,7 @@ Every category is available as a barrel:
 
 ```javascript
 import { NeetoSite } from "@neetohq/neeto-icons-rn/app-icons";
+import { NeetoSite as ChristmasNeetoSite } from "@neetohq/neeto-icons-rn/christmas-app-icons-white";
 import { Keyboard } from "@neetohq/neeto-icons-rn/elements";
 import { Clock } from "@neetohq/neeto-icons-rn/icons";
 import { Neeto } from "@neetohq/neeto-icons-rn/logos";
@@ -123,6 +125,18 @@ import { Neeto } from "@neetohq/neeto-icons/logos";
 ```javascript
 import { NeetoSite } from "@neetohq/neeto-icons/app-icons";
 ```
+
+### Christmas app icons
+
+The app icons with a Christmas touch, on a white tile or a black tile. The component names and props match the regular
+app icons, so only the import path changes.
+
+```javascript
+import { NeetoSite } from "@neetohq/neeto-icons/christmas-app-icons-white";
+import { NeetoSite } from "@neetohq/neeto-icons/christmas-app-icons-black";
+```
+
+`NeetoAssist`, `NeetoMail`, `NeetoPing`, `NeetoSocial` and `NeetoTribe` don't have a Christmas version yet.
 
 ### Props
 

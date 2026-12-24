@@ -82,6 +82,30 @@ export const COMPONENT_GENERATION_CONFIG = [
   {
     options: {
       icon: true,
+      template: appIconTemplate,
+      plugins,
+      svgProps: { width: "{size}", height: "{size}" },
+      ...commonProps,
+    },
+    destination: "./generate/christmas-app-icons-white",
+    source: "./source/christmasAppIconsWhite/**.svg",
+    iconType: OTHER_ICON_TYPE,
+  },
+  {
+    options: {
+      icon: true,
+      template: appIconTemplate,
+      plugins,
+      svgProps: { width: "{size}", height: "{size}" },
+      ...commonProps,
+    },
+    destination: "./generate/christmas-app-icons-black",
+    source: "./source/christmasAppIconsBlack/**.svg",
+    iconType: OTHER_ICON_TYPE,
+  },
+  {
+    options: {
+      icon: true,
       template: typefaceLogoTemplate,
       plugins,
       svgProps: { width: "{width}", height: "{height}" },
