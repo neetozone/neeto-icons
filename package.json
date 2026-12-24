@@ -27,26 +27,6 @@
       "require": "./dist/cjs/app-icons/*.js",
       "types": "./app-icons.d.ts"
     },
-    "./christmas-app-icons-white": {
-      "import": "./dist/christmas-app-icons-white/index.js",
-      "require": "./dist/cjs/christmas-app-icons-white/index.js",
-      "types": "./christmas-app-icons-white.d.ts"
-    },
-    "./christmas-app-icons-white/*": {
-      "import": "./dist/christmas-app-icons-white/*.js",
-      "require": "./dist/cjs/christmas-app-icons-white/*.js",
-      "types": "./dist/christmas-app-icons-white/*.d.ts"
-    },
-    "./christmas-app-icons-black": {
-      "import": "./dist/christmas-app-icons-black/index.js",
-      "require": "./dist/cjs/christmas-app-icons-black/index.js",
-      "types": "./christmas-app-icons-black.d.ts"
-    },
-    "./christmas-app-icons-black/*": {
-      "import": "./dist/christmas-app-icons-black/*.js",
-      "require": "./dist/cjs/christmas-app-icons-black/*.js",
-      "types": "./dist/christmas-app-icons-black/*.d.ts"
-    },
     "./logos": {
       "import": "./dist/logos/index.js",
       "require": "./dist/cjs/logos/index.js",

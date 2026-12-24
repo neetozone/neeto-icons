@@ -26,7 +26,6 @@ const generateComponents = () => {
       additionalTransformations = (string) => string,
       destination = "./generate/icons",
       iconType,
-      singleIconTypes = false,
     }) => {
       try {
         const indexFilePath = path.join(destination, "index.js");
@@ -109,22 +108,6 @@ const generateComponents = () => {
             );
             // append type definition
             fs.appendFileSync(typeFilePath, typeDefinition, ENCODING_STANDARD);
-
-            // write a type file for importing the icon by its own path, where
-            // it is a default export
-            if (singleIconTypes) {
-              const singleTypeFilePath = path.join(
-                "dist",
-                path.basename(destination),
-                `${componentName}.d.ts`
-              );
-              mkdirp.sync(path.dirname(singleTypeFilePath));
-              fs.writeFileSync(
-                singleTypeFilePath,
-                `import React from "react";\n\n${iconType}\r\ndeclare const ${componentName}: React.FC<IconProps>;\r\nexport default ${componentName};\r\n`,
-                ENCODING_STANDARD
-              );
-            }
           });
 
           const exportStatement = `export { \r\n\t${components.join(
